@@ -1,0 +1,40 @@
+.carruselcardscontainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.carruselcardsgrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, auto);
+    gap: .5rem;
+    flex: 1;
+}
+
+.carruselcardsarrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.carruselcardsarrow:hover {
+    scale: 115%;
+}
+
+.carruselcardsarrow img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}

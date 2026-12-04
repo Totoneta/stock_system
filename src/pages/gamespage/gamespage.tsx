@@ -2,18 +2,19 @@ import '@/styles/pages/gamespage/gamespage.css'
 // Components
 import GameCard from "@/components/features/gamecard/gamecard";
 // Img
-import DSTIMG from "@/assets/dst.avif"
-import RLIMG from "@/assets/rl.jpg"
-import LOLIMG from "@/assets/lol.avif"
-import VALOIMG from "@/assets/valorant.avif"
-import CS2IMG from "@/assets/csgo2.avif"
-import ELDENIMG from "@/assets/eldenring.webp"
-import GTAIMG from "@/assets/gtav.webp"
-import MCIMG from "@/assets/minecraft.avif"
-import DBDIMG from "@/assets/dbd.avif"
-import RDR2IMG from "@/assets/reddeadredemptiontwo.avif"
-import CYBERIMG from "@/assets/cyberpunk.avif"
-import APEXIMG from "@/assets/apex.jpg"
+import DSTIMG from "@/assets/games/dst.avif"
+import RLIMG from "@/assets/games/rl.jpg"
+import LOLIMG from "@/assets/games/lol.avif"
+import VALOIMG from "@/assets/games/valorant.avif"
+import CS2IMG from "@/assets/games/csgo2.avif"
+import ELDENIMG from "@/assets/games/eldenring.webp"
+import GTAIMG from "@/assets/games/gtav.webp"
+import MCIMG from "@/assets/games/minecraft.avif"
+import DBDIMG from "@/assets/games/dbd.avif"
+import RDR2IMG from "@/assets/games/reddeadredemptiontwo.avif"
+import CYBERIMG from "@/assets/games/cyberpunk.avif"
+import APEXIMG from "@/assets/games/apex.jpg"
+import CarruselCards from '@/components/features/carruselcards/carruselcards';
 
 interface Games {
     id: number;
@@ -42,6 +43,8 @@ export default function GamesPage() {
             <div className="gamespagetitle">
                 <h2>VIDEOJUEGOS</h2>
             </div>
+
+            <CarruselCards games={videojuegos} />
 
             <section className="gamespagecontainer">
                 {
