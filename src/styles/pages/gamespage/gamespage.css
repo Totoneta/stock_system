@@ -1,0 +1,18 @@
+.gamespagetitle {
+    height: 10dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #02002b;
+}
+
+.gamespagetitle>h2 {
+    color: #fff;
+}
+
+.gamespagecontainer {
+    display: grid;
+    grid-template-columns: 45% 45%;
+    justify-content: center;
+    align-items: center;
+}

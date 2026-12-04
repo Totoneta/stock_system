@@ -1,6 +1,4 @@
 .navbar {
-    font-family: "BBH Bogle", sans-serif;
-    letter-spacing: 5px;
     position: fixed;
     bottom: 0;
     width: 100%;
@@ -14,6 +12,7 @@
     background-color: #02002b;
     transition: all .5s ease-out;
     color: #fff;
+    z-index: 10;
 }
 
 .navbar:hover {

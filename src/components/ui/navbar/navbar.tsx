@@ -30,20 +30,14 @@ export default function NavBar() {
               </svg>Inicio</Link>
           </li>
           <li>
-            <Link to="/productos">
+            <Link to="/games">
               <svg
-                className="iconnavbar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8h5c1 0 1.857.857 2 2l1 8c.133 1.062-.336 2-1 2H5c-.664 0-1.133-.938-1-2l1-8c.143-1.143 1-2 2-2zM8 8a4 4 0 1 1 8 0" />
+                className="iconnavbar"
+                xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+                <path d="M0 0h24v24H0z" fill="none" />
+                <path fill="currentColor" d="M20 8h-4V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v4H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v4a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4h4a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2M7 14l-3-2l3-2zm5 6l-2-3h4zm0-6a2 2 0 1 1 .001-4.001A2 2 0 0 1 12 14m-2-7l2-3l2 3zm7 7v-4l3 2z" />
               </svg>
-              Productos</Link>
-          </li>
-          <li>
-            <Link to="/productos">
-              <svg
-                className="iconnavbar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5V3h6l2 5l-3 3l5 5l3-3l5 2v6h-2C10.163 21 3 13.837 3 5" />
-              </svg>
-              Contacto</Link>
+              Juegos</Link>
           </li>
         </ul>
       </nav>

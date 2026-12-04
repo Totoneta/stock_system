@@ -4,8 +4,10 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: "BBH Bogle", sans-serif;
+  letter-spacing: 3px;
 }
 
 body {
-  background-color: #535353;
+  background-color: #ececec;
 }
