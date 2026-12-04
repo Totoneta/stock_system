@@ -1,6 +1,9 @@
 import { useState } from "react";
 import GameCard from "@/components/features/gamecard/gamecard";
 import "@/styles/components/features/carruselcards/carruselcards.css";
+// Imagenes
+import LArrow from "@/assets/leftarrow.svg"
+import RArrow from "@/assets/rightarrow.svg"
 
 export interface Game {
     id: number;
@@ -39,10 +42,7 @@ export default function CarruselCards({
                 onClick={handlePrev}
                 aria-label="Página anterior de juegos"
             >
-                <svg
-                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                    <path fill="currentColor" d="m4.431 12.822l13 9A1 1 0 0 0 19 21V3a1 1 0 0 0-1.569-.823l-13 9a1.003 1.003 0 0 0 0 1.645" />
-                </svg>
+                <img src={LArrow} alt="" />
             </button>
 
             <div className="carruselcardsgrid">
@@ -61,11 +61,7 @@ export default function CarruselCards({
                 onClick={handleNext}
                 aria-label="Página siguiente de juegos"
             >
-                <svg
-                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                    <path d="M0 0h24v24H0z" fill="none" />
-                    <path fill="currentColor" d="M5.536 21.886a1 1 0 0 0 1.033-.064l13-9a1 1 0 0 0 0-1.644l-13-9A1 1 0 0 0 5 3v18a1 1 0 0 0 .536.886" />
-                </svg>
+                <img src={RArrow} alt="" />
             </button>
         </div>
     );
