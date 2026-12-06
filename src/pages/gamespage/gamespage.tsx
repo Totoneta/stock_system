@@ -1,6 +1,6 @@
 import '@/styles/pages/gamespage/gamespage.css'
-// Components
-import GameCard from "@/components/features/gamecard/gamecard";
+import type { Games } from '@/interfaces/interfaces'
+
 // Img
 import DSTIMG from "@/assets/games/dst.avif"
 import RLIMG from "@/assets/games/rl.jpg"
@@ -15,13 +15,10 @@ import RDR2IMG from "@/assets/games/reddeadredemptiontwo.avif"
 import CYBERIMG from "@/assets/games/cyberpunk.avif"
 import APEXIMG from "@/assets/games/apex.jpg"
 import CarruselCards from '@/components/features/carruselcards/carruselcards';
+import BarraAvisos from '@/components/features/barraavisos/barraavisos';
+import ContainerCardsGames from '@/components/features/containercardsgames/containercardsgames'
 
-interface Games {
-    id: number;
-    nombre: string;
-    img: string;
-}
-
+// JUEGOS
 const videojuegos: Games[] = [
     { id: 1, nombre: "DONT STARVE TOGETHER", img: DSTIMG },
     { id: 2, nombre: "ROCKET LEAGUE", img: RLIMG },
@@ -37,6 +34,11 @@ const videojuegos: Games[] = [
     { id: 12, nombre: "Apex Legends", img: APEXIMG },
 ]
 
+// BARRA AVISOS TXT1
+const texto1 = "No te olvides de visitar nuestras redes y darnos tu apoyo para seguir creciendo."
+// BARRA AVISOS TXT2
+const texto2 = "Gaming page desarrollada para compratir la pasion por los videojuegos."
+
 export default function GamesPage() {
     return (
         <section>
@@ -44,15 +46,13 @@ export default function GamesPage() {
                 <h2>VIDEOJUEGOS</h2>
             </div>
 
+            <BarraAvisos text={texto1}/>
+
             <CarruselCards games={videojuegos} />
 
-            <section className="gamespagecontainer">
-                {
-                    videojuegos.map((n, i) => (
-                        <GameCard key={`${n}-${i}`} nombre={n.nombre} img={n.img} />
-                    ))
-                }
-            </section>
+            <BarraAvisos text={texto2}/>
+
+            <ContainerCardsGames games={videojuegos} />
 
         </section>
     );

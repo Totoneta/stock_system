@@ -1,9 +1,5 @@
 import '@/styles/components/features/gamecard/gamecard.css'
-
-interface GameCardProp {
-  nombre: string
-  img: string
-}
+import type { GameCardProp } from '@/interfaces/interfaces'
 
 export default function GameCard({ nombre, img }: GameCardProp) {
   return (

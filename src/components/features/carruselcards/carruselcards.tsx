@@ -1,20 +1,11 @@
 import { useState } from "react";
 import GameCard from "@/components/features/gamecard/gamecard";
 import "@/styles/components/features/carruselcards/carruselcards.css";
+import type { CarruselCardsProps } from "@/interfaces/interfaces";
+
 // Imagenes
 import LArrow from "@/assets/leftarrow.svg"
 import RArrow from "@/assets/rightarrow.svg"
-
-export interface Game {
-    id: number;
-    nombre: string;
-    img: string;
-}
-
-interface CarruselCardsProps {
-    games: Game[];
-    itemsxpage?: number;
-}
 
 export default function CarruselCards({
     games,
