@@ -1,4 +1,5 @@
-.barraavisoscontainer {
+.barraavisoscontainerblanco,
+.barraavisoscontainernegro {
     width: 100%;
     overflow: hidden;
     background-color: #0051ff;
@@ -6,18 +7,40 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    border-top: 3px solid #fff;
+    border-bottom: 3px solid #fff;
 }
-.barraavisoscontainer> span {
+
+.barraavisoscontainerblanco>span,
+.barraavisoscontainernegro>span {
     display: inline-block;
     white-space: nowrap;
     color: #ffffff;
-    animation: movimientoderechainfinito 9s linear infinite;
+    animation: movimientoderechainfinito 15s linear infinite;
 }
+
+.barraavisoscontainerblanco {
+    border-top: 3px solid #fff;
+    border-bottom: 3px solid #fff;
+}
+.barraavisoscontainernegro {
+    border-top: 3px solid #000;
+    border-bottom: 3px solid #000;
+}
+
+.barraavisoscontainerblanco>span {
+    color: #ffffff;
+}
+.barraavisoscontainernegro>span {
+    color: #000;
+}
+
 
 @keyframes movimientoderechainfinito {
     0% {
         transform: translateX(100%);
     }
+
     100% {
         transform: translateX(-100%);
     }

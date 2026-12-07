@@ -1,7 +1,7 @@
 import { useState } from "react";
 import GameCard from "@/components/features/gamecard/gamecard";
 import "@/styles/components/features/carruselcards/carruselcards.css";
-import type { CarruselCardsProps } from "@/interfaces/interfaces";
+import type { ArrayGamesProps } from "@/interfaces/interfaces";
 
 // Imagenes
 import LArrow from "@/assets/leftarrow.svg"
@@ -10,7 +10,7 @@ import RArrow from "@/assets/rightarrow.svg"
 export default function CarruselCards({
     games,
     itemsxpage = 4,
-}: CarruselCardsProps) {
+}: ArrayGamesProps) {
     const [pageIndex, setPageIndex] = useState(0);
 
     const totalpages = Math.max(1, Math.ceil(games.length / itemsxpage));

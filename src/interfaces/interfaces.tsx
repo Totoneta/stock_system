@@ -5,26 +5,20 @@ export interface MainLayoutProps {
 }
 
 // Games
-export interface Games {
-    id: number;
+export interface GameProps {
+    id?: number;
     nombre: string;
     img: string;
+    descripcion?: string
+    categoria?: string
 }
 
-export interface ContainerCardsGamesProps {
-    games: Games[];
-}
-
-export interface CarruselCardsProps {
-    games: Games[];
+export interface ArrayGamesProps {
+    games: GameProps[];
     itemsxpage?: number;
 }
 
 export interface BarraAvisosProps {
-    text: string
-}
-
-export interface GameCardProp {
-  nombre: string
-  img: string
+    texto: string
+    color: string
 }

@@ -2,10 +2,10 @@ import '@/styles/components/features/barraavisos/barraavisos.css'
 import type { BarraAvisosProps } from '@/interfaces/interfaces'
 
 
-export default function BarraAvisos ({text}: BarraAvisosProps) {
+export default function BarraAvisos ({texto, color}: BarraAvisosProps) {
     return(
-        <aside className='barraavisoscontainer'>
-            <span>{text}</span>
+        <aside className={color == 'blanco' ? 'barraavisoscontainerblanco' : 'barraavisoscontainernegro'}>
+            <span>{texto}</span>
         </aside>
     )
 }

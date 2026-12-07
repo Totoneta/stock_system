@@ -1,0 +1,63 @@
+.gamebannercontainer {
+    height: 25rem;
+    overflow: hidden;
+    background: url("@/assets/fondo.avif");
+    background-position: center;
+    background-size: cover;
+}
+
+.gamebannerlistcontainer {
+    animation: infinitemoveup 35s linear infinite;
+}
+
+.gamebannercardcontainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: .8rem 0;
+}
+
+.gamebannercardcontainer>img {
+    width: 50%;
+}
+
+.gamebannertextcontainer {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: .3rem;
+    width: 40%;
+}
+
+.gamebannertextcontainer > h4{
+    font-size: .8rem;
+    color: #fff;
+    letter-spacing: 2px;
+}
+.gamebannertextcontainer > span{
+    font-size: .7rem;
+    letter-spacing: 1px;
+}
+
+.gamebannertextcontainer > button {
+    padding: .3rem;
+    font-size: .7rem;
+    background-color: #02002b;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    letter-spacing: 2px;
+    pointer-events: none;
+}
+
+@keyframes infinitemoveup {
+    0% {
+        transform: translateY(20%);
+    }
+    100% {
+        transform: translateY(-100%);
+    }
+}
