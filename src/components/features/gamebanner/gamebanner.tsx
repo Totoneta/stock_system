@@ -11,6 +11,7 @@ export default function GameBanner({ games }: ArrayGamesProps) {
 
     return (
         <section className="gamebannercontainer">
+            <h3>JUEGOS FAVORITOS DEL MES</h3>
             <ul className="gamebannerlistcontainer" style={style} onClick={() => setPausado((prev) => !prev)}>
                 {
                     games.map((game) => {
