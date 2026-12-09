@@ -42,6 +42,8 @@ export default function CarruselCards({
                         key={juego.id}
                         nombre={juego.nombre}
                         img={juego.img}
+                        categoria={juego.categoria}
+                        
                     />
                 ))}
             </div>

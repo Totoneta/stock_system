@@ -9,10 +9,40 @@
     border-radius: 5px;
     overflow: hidden;
     transition: transform 0.3s ease, border-color 0.3s ease;
+    border: 3px solid #fff;
 }
 
 .gamecardcontainer:hover {
     scale: 105%;
+}
+
+.gamecardcontainer>div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 0;
+    opacity: 0;
+    gap: .5rem;
+    width: 80%;
+}
+.gamecardcontainer:hover>div {
+    opacity: 1;
+}
+
+.gamecardcontainer>div>h3 {
+    transition: all 0.3s;
+    font-size: 1rem;
+    text-shadow: 0px 0px 2px #000;
+    color: #ffffff;
+    text-align: center;
+}
+.gamecardcontainer>div>span {
+    transition: all 0.3s;
+    font-size: .7rem;
+    text-shadow: 0px 0px 2px #000;
+    color: #058d00;
+    text-align: center;
 }
 
 .gamecardcontainer>img {
@@ -20,23 +50,8 @@
     position: absolute;
     opacity: 1;
     transition: all 0.3s;
-    height: 7rem;
+    height: 8rem;
     width: 10rem;
-}
-
-.gamecardcontainer>h3 {
-    z-index: 0;
-    opacity: 0;
-    transition: all 0.3s;
-    font-size: 1rem;
-    text-shadow: 0px 0px 1px #ffffff;
-    color: #02002b;
-    text-align: center;
-    width: 80%;
-}
-
-.gamecardcontainer:hover>h3 {
-    opacity: 1;
 }
 
 .gamecardcontainer:hover>img {

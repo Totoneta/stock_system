@@ -10,7 +10,7 @@ export interface GameProps {
     nombre: string;
     img: string;
     descripcion?: string
-    categoria?: string
+    categoria: string
 }
 
 export interface ArrayGamesProps {
