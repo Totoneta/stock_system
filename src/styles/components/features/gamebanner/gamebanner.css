@@ -1,7 +1,7 @@
 .gamebannercontainer {
     height: 30rem;
     overflow: hidden;
-    background: url("@/assets/fondo.avif");
+    background: url("@/assets/fondos/fondo.avif");
     background-position: center;
     background-size: cover;
 }
@@ -20,9 +20,9 @@
     z-index: 2;
     text-align: center;
     font-size: 1.5rem;
-    color: #058d00;
+    color: #fff;
     height: 3rem;
-    background: linear-gradient(#000000 40%, transparent);
+    background: linear-gradient(#000000 50%, transparent);
 }
 
 .gamebannercardcontainer {

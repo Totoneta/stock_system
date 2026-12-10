@@ -4,6 +4,12 @@ export interface MainLayoutProps {
     children: ReactNode;
 }
 
+// Input Img Text
+export interface InputImgTxtProps {
+    texto: string
+    subtexto: string
+}
+
 // Games
 export interface GameProps {
     id?: number;
